@@ -260,11 +260,3 @@ export const languages = [
 	{ language: "English", level: "C1" },
 	{ language: "German", level: "B1" },
 ];
-
-export const additional = ["Driving licence, category B", "Member of Mensa"];
-
-export const interests = [
-	"Board games and card games",
-	"Hiking",
-	"Reading books",
-];

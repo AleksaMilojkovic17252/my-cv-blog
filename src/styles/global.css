@@ -96,6 +96,10 @@ a:hover {
 	outline-offset: 3px;
 }
 
+section[id] {
+	scroll-margin-top: var(--nav-height);
+}
+
 .container {
 	width: 100%;
 	max-width: calc(1120px + 48px);
@@ -106,6 +110,11 @@ a:hover {
 @media (max-width: 640px) {
 	.container {
 		padding: 0 16px;
+	}
+
+	/* The header wraps to two rows (name + CTA, then the nav) on phones. */
+	section[id] {
+		scroll-margin-top: 6rem;
 	}
 }
 
@@ -123,8 +132,4 @@ a:hover {
 .skip-link:focus {
 	top: 12px;
 	color: var(--white);
-}
-
-section[id] {
-	scroll-margin-top: var(--nav-height);
 }

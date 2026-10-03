@@ -11,17 +11,22 @@ const links = [
 
 <header id="site-header">
 	<div class="container bar">
-		<a class="name" href="#top">{profile.name}</a>
+		<a class="name" href="#top">
+			{profile.name}
+		</a>
 		<nav aria-label="Sections">
-			{links.map((l) => <a href={l.href}>{l.label}</a>)}
+			{links.map((l) => (
+				<a href={l.href}>{l.label}</a>
+			))}
 		</nav>
-		<a class="cta" href="#contact">Contact me</a>
+		<a class="cta" href="#contact">
+			Contact me
+		</a>
 	</div>
 </header>
 <script>
 	const header = document.getElementById("site-header");
-	const update = () =>
-		header?.classList.toggle("scrolled", window.scrollY > 8);
+	const update = () => header?.classList.toggle("scrolled", window.scrollY > 8);
 	update();
 	window.addEventListener("scroll", update, { passive: true });
 </script>
@@ -76,8 +81,22 @@ const links = [
 		color: var(--white);
 	}
 	@media (max-width: 640px) {
+		.bar {
+			flex-wrap: wrap;
+			gap: 0 1rem;
+			height: auto;
+			min-height: var(--nav-height);
+			padding-top: 0.6rem;
+		}
 		nav {
-			display: none;
+			order: 3;
+			width: 100%;
+			overflow-x: auto;
+			padding: 0.5rem 0 0.6rem;
+			scrollbar-width: none;
+		}
+		nav a {
+			white-space: nowrap;
 		}
 	}
 </style>

@@ -3,7 +3,6 @@
 	"description": "Aleksa Milojkovic's personal CV website.",
 	"dependencies": {
 		"@astrojs/cloudflare": "12.6.12",
-		"@astrojs/mdx": "4.3.13",
 		"@astrojs/sitemap": "3.6.1",
 		"@fontsource-variable/schibsted-grotesk": "^5.3.0",
 		"astro": "5.16.9",

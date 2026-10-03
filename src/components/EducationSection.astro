@@ -1,33 +1,43 @@
 ---
-import { education, certifications } from "../data/cv";
+import { education, certifications, languages } from "../data/cv";
 ---
 
 <section id="education" class="band">
 	<div class="container">
 		<h2>Education</h2>
 		<div class="list">
-			{
-				education.map((e) => (
-					<article>
-						<h3>{e.degree}</h3>
-						<p class="meta">
-							{e.school}, {e.dates}. {e.gpa}
-						</p>
-						<p>{e.description}</p>
-					</article>
-				))
-			}
+			{education.map((e) => (
+				<article>
+					<h3>{e.degree}</h3>
+					<p class="meta">
+						{e.school}, {e.dates}. {e.gpa}
+					</p>
+					<p>{e.description}</p>
+				</article>
+			))}
 		</div>
-		<h3 class="cert-title">Certifications</h3>
-		<ul>
-			{
-				certifications.map((c) => (
-					<li>
-						{c.title}, {c.dates}
-					</li>
-				))
-			}
-		</ul>
+		<div class="extras">
+			<div>
+				<h3>Certifications</h3>
+				<ul>
+					{certifications.map((c) => (
+						<li>
+							{c.title}, {c.dates}
+						</li>
+					))}
+				</ul>
+			</div>
+			<div>
+				<h3>Languages</h3>
+				<ul>
+					{languages.map((l) => (
+						<li>
+							{l.language}, {l.level}
+						</li>
+					))}
+				</ul>
+			</div>
+		</div>
 	</div>
 </section>
 <style>
@@ -39,8 +49,14 @@ import { education, certifications } from "../data/cv";
 		gap: 2rem;
 		margin-top: 2rem;
 	}
+	.extras {
+		display: grid;
+		gap: 2rem;
+		margin-top: 2.5rem;
+	}
 	@media (min-width: 800px) {
-		.list {
+		.list,
+		.extras {
 			grid-template-columns: 1fr 1fr;
 			gap: 3rem;
 		}
@@ -50,11 +66,9 @@ import { education, certifications } from "../data/cv";
 		color: var(--muted);
 		font-size: 0.9rem;
 	}
-	.cert-title {
-		margin: 2.5rem 0 0.75rem;
-	}
 	ul {
 		display: grid;
 		gap: 0.3rem;
+		margin-top: 0.75rem;
 	}
 </style>

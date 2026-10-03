@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Personal portfolio site to showcase the owner to prospective employers (no blog for now): Astro 5 (TypeScript strict) deployed to Cloudflare Workers with static assets. Started from Cloudflare's `astro-blog-starter-template`, so some starter leftovers may remain (e.g. the unused `@astrojs/mdx` integration).
+Personal portfolio site to showcase the owner to prospective employers (no blog for now): Astro 5 (TypeScript strict) deployed to Cloudflare Workers with static assets. Started from Cloudflare's `astro-blog-starter-template`, so some starter leftovers may remain.
 
 ## Commands
 

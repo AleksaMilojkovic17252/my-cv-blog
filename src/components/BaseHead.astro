@@ -3,8 +3,6 @@
 // all pages through the use of the <BaseHead /> component.
 import "@fontsource-variable/schibsted-grotesk";
 import "../styles/global.css";
-import { getImage } from "astro:assets";
-import portrait from "../assets/aleksa.jpg";
 
 interface Props {
 	title: string;
@@ -14,9 +12,6 @@ interface Props {
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
 const { title, description } = Astro.props;
-const ogImage = (await getImage({ src: portrait, width: 1200, format: "jpg" }))
-	.src;
-const image = new URL(ogImage, Astro.site).href;
 ---
 
 <!-- Global Metadata -->
@@ -39,14 +34,12 @@ const image = new URL(ogImage, Astro.site).href;
 <meta property="og:url" content={Astro.url} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:image" content={image} />
 
 <!-- Twitter -->
 <meta
 	property="twitter:card"
-	content="summary_large_image"
+	content="summary"
 />
 <meta property="twitter:url" content={Astro.url} />
 <meta property="twitter:title" content={title} />
 <meta property="twitter:description" content={description} />
-<meta property="twitter:image" content={image} />

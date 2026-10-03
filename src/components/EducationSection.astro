@@ -1,0 +1,60 @@
+---
+import { education, certifications } from "../data/cv";
+---
+
+<section id="education" class="band">
+	<div class="container">
+		<h2>Education</h2>
+		<div class="list">
+			{
+				education.map((e) => (
+					<article>
+						<h3>{e.degree}</h3>
+						<p class="meta">
+							{e.school}, {e.dates}. {e.gpa}
+						</p>
+						<p>{e.description}</p>
+					</article>
+				))
+			}
+		</div>
+		<h3 class="cert-title">Certifications</h3>
+		<ul>
+			{
+				certifications.map((c) => (
+					<li>
+						{c.title}, {c.dates}
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>
+<style>
+	.band {
+		padding: 4.5rem 0;
+	}
+	.list {
+		display: grid;
+		gap: 2rem;
+		margin-top: 2rem;
+	}
+	@media (min-width: 800px) {
+		.list {
+			grid-template-columns: 1fr 1fr;
+			gap: 3rem;
+		}
+	}
+	.meta {
+		margin: 0.25rem 0 0.5rem;
+		color: var(--muted);
+		font-size: 0.9rem;
+	}
+	.cert-title {
+		margin: 2.5rem 0 0.75rem;
+	}
+	ul {
+		display: grid;
+		gap: 0.3rem;
+	}
+</style>

@@ -1,0 +1,100 @@
+---
+import Chip from "./Chip.astro";
+import { experience } from "../data/cv";
+---
+
+<section id="experience" class="band">
+	<div class="container">
+		<h2>Experience</h2>
+		<div class="company">
+			<h3>{experience.company}</h3>
+			<p class="role">{experience.role}</p>
+			<p class="dates">{experience.dates}</p>
+		</div>
+		{
+			experience.projects.map((p) => (
+				<article class="project">
+					<div class="left">
+						<h3>{p.title}</h3>
+						<p class="proj-role">{p.role}</p>
+						<div class="chips">
+							{p.stack.map((s) => (
+								<Chip>{s}</Chip>
+							))}
+						</div>
+					</div>
+					<div class="right">
+						<p>{p.summary}</p>
+						<ul>
+							{p.highlights.map((h) => (
+								<li>{h}</li>
+							))}
+						</ul>
+					</div>
+				</article>
+			))
+		}
+		<article class="intern">
+			<h3>{experience.internship.role}</h3>
+			<p class="dates">
+				{experience.internship.company}, {experience.internship.dates}
+			</p>
+			<p>{experience.internship.summary}</p>
+		</article>
+	</div>
+</section>
+<style>
+	.band {
+		padding: 4.5rem 0;
+		background: var(--paper);
+	}
+	.company {
+		margin: 1.5rem 0 1rem;
+	}
+	.role {
+		font-weight: 600;
+	}
+	.dates {
+		color: var(--muted);
+		font-size: 0.8rem;
+	}
+	.project {
+		display: grid;
+		gap: 1.25rem;
+		padding: 2rem 0;
+		border-top: 1px solid var(--line);
+	}
+	.proj-role {
+		margin: 0.25rem 0 0.75rem;
+		color: var(--muted);
+		font-size: 0.9rem;
+	}
+	.chips {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+	}
+	.right ul {
+		margin-top: 0.75rem;
+		display: grid;
+		gap: 0.4rem;
+	}
+	.intern {
+		padding-top: 2rem;
+		border-top: 1px solid var(--line);
+	}
+	.intern p {
+		margin-top: 0.25rem;
+	}
+	@media (min-width: 900px) {
+		.project {
+			grid-template-columns: 1fr 1.6fr;
+			gap: 3rem;
+		}
+		.left {
+			position: sticky;
+			top: calc(var(--nav-height) + 1.5rem);
+			align-self: start;
+		}
+	}
+</style>

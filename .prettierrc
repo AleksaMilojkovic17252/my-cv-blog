@@ -1,0 +1,7 @@
+{
+	"useTabs": true,
+	"singleQuote": false,
+	"semi": true,
+	"plugins": ["prettier-plugin-astro"],
+	"overrides": [{ "files": "*.astro", "options": { "parser": "astro" } }]
+}

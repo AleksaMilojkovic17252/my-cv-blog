@@ -10,30 +10,29 @@ import { experience } from "../data/cv";
 			<h3>{experience.company}</h3>
 			<p class="role">{experience.role}</p>
 			<p class="dates">{experience.dates}</p>
+			<p class="note">{experience.note}</p>
 		</div>
-		{
-			experience.projects.map((p) => (
-				<article class="project">
-					<div class="left">
-						<h3>{p.title}</h3>
-						<p class="proj-role">{p.role}</p>
-						<div class="chips">
-							{p.stack.map((s) => (
-								<Chip>{s}</Chip>
-							))}
-						</div>
+		{experience.projects.map((p) => (
+			<article class="project">
+				<div class="left">
+					<h3>{p.title}</h3>
+					<p class="proj-role">{p.role}</p>
+					<div class="chips">
+						{p.stack.map((s) => (
+							<Chip>{s}</Chip>
+						))}
 					</div>
-					<div class="right">
-						<p>{p.summary}</p>
-						<ul>
-							{p.highlights.map((h) => (
-								<li>{h}</li>
-							))}
-						</ul>
-					</div>
-				</article>
-			))
-		}
+				</div>
+				<div class="right">
+					<p>{p.summary}</p>
+					<ul>
+						{p.highlights.map((h) => (
+							<li>{h}</li>
+						))}
+					</ul>
+				</div>
+			</article>
+		))}
 		<article class="intern">
 			<h3>{experience.internship.role}</h3>
 			<p class="dates">
@@ -53,6 +52,11 @@ import { experience } from "../data/cv";
 	}
 	.role {
 		font-weight: 600;
+	}
+	.note {
+		margin-top: 0.5rem;
+		color: var(--muted);
+		font-size: 0.9rem;
 	}
 	.dates {
 		color: var(--muted);

@@ -24,10 +24,19 @@ export interface ExperienceProject {
 	highlights: string[];
 }
 
+export interface Project {
+	title: string;
+	repo?: string;
+	dates: string;
+	description: string;
+	stack: string[];
+}
+
 export const experience = {
 	company: "Accordia Group LLC",
 	role: "Software Engineer",
 	dates: "04.2023 – 06.2026",
+	note: "I worked on all five projects in parallel from when I joined, and kept maintaining them until I left.",
 	projects: [
 		{
 			title: "Hedge Fund Portfolio Management System",
@@ -136,9 +145,10 @@ export const experience = {
 };
 
 // Newest first.
-export const projects = [
+export const projects: Project[] = [
 	{
 		title: "Multimodal media player",
+		repo: "https://github.com/AleksaMilojkovic17252/multimodal-media-controller",
 		dates: "07.2026 – 08.2026",
 		description:
 			"Built a fully offline Linux media controller in Python and PyQt, driven by hand gestures and voice. A custom 1D-CNN gesture model reached macro-F1 0.930 under leave-one-group-out validation, a grammar-constrained Vosk recogniser raised voice recognition from 78.6% to 100%, and the pipeline is covered by 197 tests.",
@@ -146,6 +156,7 @@ export const projects = [
 	},
 	{
 		title: "Mapping Austria’s public transportation system",
+		repo: "https://github.com/AleksaMilojkovic17252/gis-project-part-3",
 		dates: "03.2026 – 05.2026",
 		description:
 			"End-to-end geospatial pipeline over Austrian OpenStreetMap data: PostGIS spatial analysis, OGC API–Features endpoints behind a React/Leaflet client, and SUMO traffic simulation analysed with GeoPandas and MovingPandas to surface congestion and emission hot spots.",
@@ -161,6 +172,7 @@ export const projects = [
 	},
 	{
 		title: "Android camping application",
+		repo: "https://github.com/AleksaMilojkovic17252/MOSISProjAleMat",
 		dates: "06.2022 – 09.2022",
 		description:
 			"Camping trip planner with live user locations and activities on OSM maps (“Android Development” course).",

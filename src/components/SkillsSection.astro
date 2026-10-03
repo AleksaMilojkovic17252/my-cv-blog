@@ -1,0 +1,55 @@
+---
+import Chip from "./Chip.astro";
+import { skills } from "../data/cv";
+---
+
+<section id="skills" class="band">
+	<div class="container">
+		<h2>Skills</h2>
+		<dl>
+			{
+				skills.map((s) => (
+					<div class="row">
+						<dt>{s.category}</dt>
+						<dd>
+							{s.items.map((i) => (
+								<Chip>{i}</Chip>
+							))}
+						</dd>
+					</div>
+				))
+			}
+		</dl>
+	</div>
+</section>
+<style>
+	.band {
+		padding: 4.5rem 0;
+		background: var(--paper);
+	}
+	dl {
+		margin: 2rem 0 0;
+	}
+	.row {
+		display: grid;
+		gap: 0.5rem;
+		padding: 1rem 0;
+		border-top: 1px solid var(--line);
+	}
+	dt {
+		font-weight: 700;
+		color: var(--pine);
+	}
+	dd {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+		margin: 0;
+	}
+	@media (min-width: 800px) {
+		.row {
+			grid-template-columns: 220px 1fr;
+			gap: 2rem;
+		}
+	}
+</style>

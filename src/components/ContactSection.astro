@@ -1,0 +1,59 @@
+---
+import { contact } from "../data/cv";
+---
+
+<section id="contact" class="band">
+	<div class="container">
+		<h2>Contact</h2>
+		<p>Open to full-time roles. The quickest way to reach me is email.</p>
+		<ul>
+			<li>
+				<a href={`mailto:${contact.email}`}>{contact.email}</a>
+			</li>
+			<li>
+				<a href={contact.linkedin}>LinkedIn</a>
+			</li>
+			<li>
+				<a href={contact.github}>GitHub</a>
+			</li>
+			<li>
+				<a href={contact.cv} download={contact.cvFileName}>
+					Download CV (PDF)
+				</a>
+			</li>
+		</ul>
+	</div>
+</section>
+<style>
+	.band {
+		padding: 4.5rem 0;
+		background: var(--pine);
+		color: var(--white);
+	}
+	h2 {
+		color: var(--white);
+	}
+	p {
+		margin-top: 0.75rem;
+		color: var(--mint);
+	}
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem 2rem;
+		margin-top: 1.5rem;
+		padding: 0;
+		list-style: none;
+		font-size: 1.1rem;
+		font-weight: 600;
+	}
+	a {
+		color: var(--white);
+	}
+	a:hover {
+		color: var(--mint);
+	}
+	a:focus-visible {
+		outline-color: var(--mint);
+	}
+</style>

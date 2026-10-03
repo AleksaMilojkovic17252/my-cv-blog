@@ -1,0 +1,149 @@
+---
+import { profile, contact } from "../data/cv";
+
+const summary = profile.summary
+	.split(/(?<=\.)\s/)
+	.slice(0, 2)
+	.join(" ");
+---
+
+<section class="hero" id="top">
+	<div class="container">
+		<div class="text">
+			<p class="badge">
+				<span class="dot"></span>
+				{profile.availability} · {profile.location}
+			</p>
+			<h1>
+				<span class="name">{profile.name}</span>
+				<span class="headline">{profile.headline}</span>
+			</h1>
+			<p class="summary">{summary}</p>
+			<div class="actions">
+				<a class="btn primary" href={`mailto:${contact.email}`}>
+					Email me
+				</a>
+				<a
+					class="btn secondary"
+					href={contact.cv}
+					download={contact.cvFileName}
+				>
+					Download CV
+				</a>
+			</div>
+			<ul class="links">
+				<li>
+					<a href={contact.linkedin}>LinkedIn</a>
+				</li>
+				<li>
+					<a href={contact.github}>GitHub</a>
+				</li>
+				<li>
+					<a href="#experience">See experience</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+</section>
+<style>
+	.hero {
+		padding: 3rem 0 4rem;
+	}
+	.text {
+		max-width: 52rem;
+	}
+	.badge {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
+		margin-bottom: 1.5rem;
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: var(--pine);
+	}
+	.dot {
+		width: 10px;
+		height: 10px;
+		border-radius: 50%;
+		background: var(--fern);
+		box-shadow: 0 0 0 5px var(--mint);
+	}
+	.name {
+		display: block;
+		margin-bottom: 0.5rem;
+		color: var(--ink);
+		font-size: 1.25rem;
+		font-weight: 600;
+		letter-spacing: 0;
+		line-height: 1.6;
+	}
+	.headline {
+		display: block;
+	}
+	.summary {
+		margin-top: 1.5rem;
+		color: var(--muted);
+	}
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin-top: 2rem;
+	}
+	.btn {
+		padding: 0.6rem 1.3rem;
+		border-radius: 10px;
+		font-weight: 600;
+		text-decoration: none;
+		border: 2px solid var(--fern);
+	}
+	.primary {
+		background: var(--fern);
+		color: var(--white);
+	}
+	.primary:hover {
+		background: var(--pine);
+		border-color: var(--pine);
+		color: var(--white);
+	}
+	.secondary {
+		color: var(--fern);
+	}
+	.secondary:hover {
+		background: var(--mint);
+	}
+	.links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.5rem;
+		margin-top: 1.5rem;
+		padding: 0;
+		list-style: none;
+		font-size: 0.9rem;
+	}
+	@media (min-width: 900px) {
+		.hero {
+			padding: 5rem 0 6rem;
+		}
+	}
+	@media (prefers-reduced-motion: no-preference) {
+		.text > * {
+			animation: settle 400ms ease-out both;
+		}
+		.text > :nth-child(2) {
+			animation-delay: 60ms;
+		}
+		.text > :nth-child(3) {
+			animation-delay: 120ms;
+		}
+		.text > :nth-child(n + 4) {
+			animation-delay: 180ms;
+		}
+	}
+	@keyframes settle {
+		from {
+			opacity: 0.6;
+			transform: translateY(12px);
+		}
+	}
+</style>

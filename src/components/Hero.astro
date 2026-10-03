@@ -12,7 +12,7 @@ const summary = profile.summary
 		<div class="text">
 			<p class="badge">
 				<span class="dot"></span>
-				{profile.availability}
+				{profile.availability} · {profile.location}
 			</p>
 			<h1>
 				<span class="name">{profile.name}</span>
@@ -23,8 +23,12 @@ const summary = profile.summary
 				<a class="btn primary" href={`mailto:${contact.email}`}>
 					Email me
 				</a>
-				<a class="btn secondary" href="#experience">
-					See experience
+				<a
+					class="btn secondary"
+					href={contact.cv}
+					download={contact.cvFileName}
+				>
+					Download CV
 				</a>
 			</div>
 			<ul class="links">
@@ -35,9 +39,7 @@ const summary = profile.summary
 					<a href={contact.github}>GitHub</a>
 				</li>
 				<li>
-					<a href={`tel:${contact.phone.replace(/\s/g, "")}`}>
-						{contact.phone}
-					</a>
+					<a href="#experience">See experience</a>
 				</li>
 			</ul>
 		</div>

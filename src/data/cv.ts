@@ -9,9 +9,10 @@ export const profile = {
 
 export const contact = {
 	email: "aleksa.milojkovic.bs99@gmail.com",
-	phone: "+381 65 516 9135",
 	linkedin: "https://www.linkedin.com/in/aleksa-milojkovic-629bb1439",
 	github: "https://github.com/AleksaMilojkovic17252",
+	cv: "/cv.pdf",
+	cvFileName: "Aleksa_Milojkovic_CV.pdf",
 };
 
 export interface ExperienceProject {

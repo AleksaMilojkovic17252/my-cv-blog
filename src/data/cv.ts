@@ -1,9 +1,10 @@
 export const profile = {
 	name: "Aleksa Milojković",
-	headline: "Full-stack and mobile software engineer in Niš, Serbia.",
+	headline:
+		"Full-stack and mobile engineer building production apps with Angular, React and .NET.",
 	location: "Niš, Serbia",
 	summary:
-		"Experienced and hardworking Full-Stack and Mobile Software Engineer with a strong background in delivering production-ready applications and leveraging edge services. Proficient across the stack with React, React Native, Angular, Kotlin, and Express. Experienced in managing complex data environments using MySQL, MSSQL, CockroachDB, and MongoDB. Passionate about DevOps and developer productivity.",
+		"Software engineer with over three years at Accordia Group, building portfolio and ETF platforms for hedge funds, an edge-based authentication system with a React Native authenticator app, and internal tools. I work across the stack from Angular and React to .NET and Cloudflare Workers, own the CI/CD and DevOps side of my projects, and set up AI-assisted workflows with Claude Code for my teams.",
 	availability: "Open to full-time roles",
 };
 
@@ -34,7 +35,7 @@ export const experience = {
 			summary:
 				"Portfolio management web application for hedge fund managers to oversee their securities and orders, including ETL data extraction and FIX message processing.",
 			stack: [
-				"Angular v20",
+				"Angular 20",
 				"TypeScript",
 				".NET 9",
 				"Grafana",
@@ -48,7 +49,7 @@ export const experience = {
 				"Developed a system for processing FIX messages.",
 				"Created new .NET services and synchronisation scripts for updating the database.",
 				"Collaborated directly with the client to identify their needs and requirements.",
-				"Used Claude Code extensively and created custom skills; worked with the team to upgrade the project so it can be used easily with Claude Code, and to make Multica useful for the project.",
+				"Set the project up for AI-assisted development: wrote custom Claude Code skills, restructured the codebase with the team so Claude Code works well on it, and brought Multica into the team’s workflow.",
 			],
 		},
 		{
@@ -63,14 +64,14 @@ export const experience = {
 				"Introduced automated OpenAPI document generation to keep the API contract in sync for consumers.",
 				"Expanded automated test coverage for the new system and contributed to the CI/CD pipeline.",
 				"Worked directly with the client to refine requirements around their existing trading workflow.",
-				"Created the CLAUDE.md file and added Angular skills, and worked with the team to make the front-end code easily maintainable and upgradable by AI.",
+				"Wrote the project’s CLAUDE.md and Angular skills, and worked with the team to keep the front end structured for AI-assisted maintenance and upgrades.",
 			],
 		},
 		{
 			title: "Universal Authentication System",
 			role: "Full-stack developer",
 			summary:
-				"Authentication system replacing usernames and passwords with a distributed, zero-trust network that hides the user's identity, enhancing security and privacy.",
+				"Authentication system replacing usernames and passwords with a distributed, zero-trust network that hides the user’s identity, enhancing security and privacy.",
 			stack: [
 				"React",
 				"Express",
@@ -93,13 +94,13 @@ export const experience = {
 			title: "Greek Island Tour Booking Platform",
 			role: "Full-stack developer, team lead",
 			summary:
-				"Web application used by passengers on Greek island cruises to browse and request guided tours at their destinations, with the available offering driven by the ship's itinerary.",
+				"Web application used by passengers on Greek island cruises to browse and request guided tours at their destinations, with the available offering driven by the ship’s itinerary.",
 			stack: ["PHP", "MySQL", "JavaScript", "Hostinger", "Linux"],
 			highlights: [
 				"Maintained and extended the legacy PHP/MySQL application in production, working in a team of three.",
 				"Refactored legacy code and brought the codebase in line with the PHP version in use.",
 				"Implemented a scheduled process driven by the ship timetable that updates the attractions database on arrival, so passengers see the tours available at the island they have docked at.",
-				"Handled the DevOps side, including migrating the application and its services from the client's existing provider to team-managed infrastructure on Hostinger.",
+				"Handled the DevOps side, including migrating the application and its services from the client’s existing provider to team-managed infrastructure on Hostinger.",
 			],
 		},
 		{
@@ -120,8 +121,8 @@ export const experience = {
 				"Created and maintained the project, leading a small team and producing technical specifications and code documentation for onboarding developers.",
 				"Built the React front end with TanStack Query and Tailwind, and an Express API with OpenAPI specifications, modelling the database with Sequelize.",
 				"Implemented reporting on users and project budgets, including integrating Azure tasks into the reports.",
-				"Created MCP servers that let AI summarise users' daily and weekly reports and help the team generate weekly reports.",
-				"Handled tickets, delivered product updates and built the release pipelines.",
+				"Created MCP servers that let AI summarise users’ daily and weekly reports and help the team generate weekly reports.",
+				"Built the release pipelines and took product updates from ticket to production.",
 			],
 		},
 	] satisfies ExperienceProject[],
@@ -134,23 +135,17 @@ export const experience = {
 	},
 };
 
+// Newest first.
 export const projects = [
 	{
-		title: "ELK Stack with Packetbeat for network traffic analysis",
-		dates: "11.2021 – 12.2021",
+		title: "Multimodal media player",
+		dates: "07.2026 – 08.2026",
 		description:
-			"Set up the ELK stack (Elasticsearch, Logstash, Kibana) with Packetbeat to monitor the university’s network traffic, with dashboards for HTTP and TLS traffic. Course project for “Computer Network Design”.",
-		stack: ["Elasticsearch", "Logstash", "Kibana", "Packetbeat"],
+			"Built a fully offline Linux media controller in Python and PyQt, driven by hand gestures and voice. A custom 1D-CNN gesture model reached macro-F1 0.930 under leave-one-group-out validation, a grammar-constrained Vosk recogniser raised voice recognition from 78.6% to 100%, and the pipeline is covered by 197 tests.",
+		stack: ["Python", "PyQt", "Vosk"],
 	},
 	{
-		title: "Android camping application",
-		dates: "06.2022 – 09.2022",
-		description:
-			"Camping trip planner with live user locations and activities on OSM maps (“Android Development” course).",
-		stack: ["Android", "OpenStreetMap"],
-	},
-	{
-		title: "Mapping out Austria’s Public transportation system",
+		title: "Mapping Austria’s public transportation system",
 		dates: "03.2026 – 05.2026",
 		description:
 			"End-to-end geospatial pipeline over Austrian OpenStreetMap data: PostGIS spatial analysis, OGC API–Features endpoints behind a React/Leaflet client, and SUMO traffic simulation analysed with GeoPandas and MovingPandas to surface congestion and emission hot spots.",
@@ -165,11 +160,18 @@ export const projects = [
 		],
 	},
 	{
-		title: "Multimodal media player",
-		dates: "07.2026 – 08.2026",
+		title: "Android camping application",
+		dates: "06.2022 – 09.2022",
 		description:
-			"Built a fully offline Linux media controller in Python and PyQt, driven by hand gestures and voice. A custom 1D-CNN gesture model reached macro-F1 0.930 under leave-one-group-out validation, a grammar-constrained Vosk recogniser raised voice recognition from 78.6% to 100%, and the pipeline is covered by 197 tests.",
-		stack: ["Python", "PyQt", "Vosk"],
+			"Camping trip planner with live user locations and activities on OSM maps (“Android Development” course).",
+		stack: ["Android", "OpenStreetMap"],
+	},
+	{
+		title: "ELK Stack with Packetbeat for network traffic analysis",
+		dates: "11.2021 – 12.2021",
+		description:
+			"Set up the ELK stack (Elasticsearch, Logstash, Kibana) with Packetbeat to monitor the university’s network traffic, with dashboards for HTTP and TLS traffic. Course project for “Computer Network Design”.",
+		stack: ["Elasticsearch", "Logstash", "Kibana", "Packetbeat"],
 	},
 ];
 
@@ -184,30 +186,17 @@ export const skills = [
 	},
 	{
 		category: "Backend",
-		items: ["Express", "Node.js", ".NET", "Cloudflare Workers", "Hono"],
+		items: ["Express", "Node.js", ".NET", "Cloudflare Workers", "Sequelize"],
 	},
-	{ category: "Mobile", items: ["React Native", "Kotlin", "Flutter"] },
-	{
-		category: "APIs",
-		items: [
-			"REST API design",
-			"OpenAPI specification authoring and consumption",
-		],
-	},
+	{ category: "Mobile", items: ["React Native", "Kotlin"] },
+	{ category: "APIs", items: ["REST API design", "OpenAPI"] },
 	{
 		category: "SQL databases",
-		items: [
-			"MySQL",
-			"PostgreSQL",
-			"MS SQL",
-			"CockroachDB",
-			"D1 Database",
-			"Sequelize",
-		],
+		items: ["MySQL", "PostgreSQL", "MS SQL", "CockroachDB", "Cloudflare D1"],
 	},
 	{
 		category: "NoSQL databases",
-		items: ["Redis", "Cloudflare KV Namespaces", "MongoDB", "Elasticsearch"],
+		items: ["MongoDB", "Cloudflare KV", "Elasticsearch"],
 	},
 	{ category: "Testing", items: ["Vitest", "Playwright", "Selenium"] },
 	{
@@ -215,17 +204,16 @@ export const skills = [
 		items: [
 			"Git",
 			"Docker",
-			"CI/CD pipelines (GitHub Actions, Azure Pipelines, GitLab CI/CD)",
-			"Linux server administration",
+			"GitHub Actions",
+			"Azure Pipelines",
+			"GitLab CI/CD",
+			"Linux servers",
 			"AWS",
 		],
 	},
 	{
 		category: "Ways of working",
-		items: [
-			"Agile / SCRUM",
-			"Working independently, in small and medium-sized teams, and leading small teams",
-		],
+		items: ["Agile / Scrum", "Leading small teams", "Working with clients"],
 	},
 ];
 

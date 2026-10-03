@@ -8,8 +8,10 @@ const summary = profile.summary.split(/(?<=\.)\s/).slice(0, 2).join(" ");
 	<div class="container">
 		<div class="text">
 			<p class="badge"><span class="dot"></span>{profile.availability}</p>
-			<p class="name">{profile.name}</p>
-			<h1>{profile.headline}</h1>
+			<h1>
+				<span class="name">{profile.name}</span>
+				<span class="headline">{profile.headline}</span>
+			</h1>
 			<p class="summary">{summary}</p>
 			<div class="actions">
 				<a class="btn primary" href={`mailto:${contact.email}`}>Email me</a>
@@ -47,9 +49,16 @@ const summary = profile.summary.split(/(?<=\.)\s/).slice(0, 2).join(" ");
 		box-shadow: 0 0 0 5px var(--mint);
 	}
 	.name {
+		display: block;
 		margin-bottom: 0.5rem;
+		color: var(--ink);
 		font-size: 1.25rem;
 		font-weight: 600;
+		letter-spacing: 0;
+		line-height: 1.6;
+	}
+	.headline {
+		display: block;
 	}
 	.summary {
 		margin-top: 1.5rem;

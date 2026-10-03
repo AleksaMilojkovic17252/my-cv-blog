@@ -1,5 +1,5 @@
 ---
-import { profile, contact, experience } from "../data/cv";
+import { profile, contact } from "../data/cv";
 
 const summary = profile.summary.split(/(?<=\.)\s/).slice(0, 2).join(" ");
 ---
@@ -15,11 +15,6 @@ const summary = profile.summary.split(/(?<=\.)\s/).slice(0, 2).join(" ");
 				<a class="btn primary" href={`mailto:${contact.email}`}>Email me</a>
 				<a class="btn secondary" href="#experience">See experience</a>
 			</div>
-			<ul class="facts">
-				<li class="fact">Master's in Computer Science, GPA 10/10</li>
-				<li class="fact">3 years at {experience.company.replace(" LLC", "")}</li>
-				<li class="fact">TypeScript, Angular, React, .NET</li>
-			</ul>
 			<ul class="links">
 				<li><a href={contact.linkedin}>LinkedIn</a></li>
 				<li><a href={contact.github}>GitHub</a></li>
@@ -96,22 +91,6 @@ const summary = profile.summary.split(/(?<=\.)\s/).slice(0, 2).join(" ");
 		padding: 0;
 		list-style: none;
 		font-size: 0.9rem;
-	}
-	.facts {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.5rem;
-		margin: 2rem 0 0;
-		padding: 0;
-		list-style: none;
-	}
-	.fact {
-		padding: 0.4rem 0.9rem;
-		border-radius: 999px;
-		background: var(--mint);
-		color: var(--pine);
-		font-size: 0.8rem;
-		font-weight: 600;
 	}
 	@media (min-width: 900px) {
 		.hero {

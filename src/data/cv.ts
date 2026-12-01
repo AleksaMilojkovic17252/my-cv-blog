@@ -35,7 +35,7 @@ export interface Project {
 export const experience = {
 	company: "Accordia Group LLC",
 	role: "Software Engineer",
-	dates: "04.2023 – 06.2026",
+	dates: "04.2023 - 06.2026",
 	note: "I worked on all five projects in parallel from when I joined, and kept maintaining them until I left.",
 	projects: [
 		{
@@ -58,7 +58,7 @@ export const experience = {
 				"Developed a system for processing FIX messages.",
 				"Created new .NET services and synchronisation scripts for updating the database.",
 				"Collaborated directly with the client to identify their needs and requirements.",
-				"Set the project up for AI-assisted development: wrote custom Claude Code skills, restructured the codebase with the team so Claude Code works well on it, and brought Multica into the team’s workflow.",
+				"Set the project up for AI-assisted development: wrote custom Claude Code skills, restructured the codebase with the team so Claude Code works well on it, and brought Multica into the team's workflow.",
 			],
 		},
 		{
@@ -73,14 +73,14 @@ export const experience = {
 				"Introduced automated OpenAPI document generation to keep the API contract in sync for consumers.",
 				"Expanded automated test coverage for the new system and contributed to the CI/CD pipeline.",
 				"Worked directly with the client to refine requirements around their existing trading workflow.",
-				"Wrote the project’s CLAUDE.md and Angular skills, and worked with the team to keep the front end structured for AI-assisted maintenance and upgrades.",
+				"Wrote the project's CLAUDE.md and Angular skills, and worked with the team to keep the front end structured for AI-assisted maintenance and upgrades.",
 			],
 		},
 		{
 			title: "Universal Authentication System",
 			role: "Full-stack developer",
 			summary:
-				"Authentication system replacing usernames and passwords with a distributed, zero-trust network that hides the user’s identity, enhancing security and privacy.",
+				"Authentication system replacing usernames and passwords with a distributed, zero-trust network that hides the user's identity, enhancing security and privacy.",
 			stack: [
 				"React",
 				"Express",
@@ -103,13 +103,13 @@ export const experience = {
 			title: "Greek Island Tour Booking Platform",
 			role: "Full-stack developer, team lead",
 			summary:
-				"Web application used by passengers on Greek island cruises to browse and request guided tours at their destinations, with the available offering driven by the ship’s itinerary.",
+				"Web application used by passengers on Greek island cruises to browse and request guided tours at their destinations, with the available offering driven by the ship's itinerary.",
 			stack: ["PHP", "MySQL", "JavaScript", "Hostinger", "Linux"],
 			highlights: [
 				"Maintained and extended the legacy PHP/MySQL application in production, working in a team of three.",
 				"Refactored legacy code and brought the codebase in line with the PHP version in use.",
 				"Implemented a scheduled process driven by the ship timetable that updates the attractions database on arrival, so passengers see the tours available at the island they have docked at.",
-				"Handled the DevOps side, including migrating the application and its services from the client’s existing provider to team-managed infrastructure on Hostinger.",
+				"Handled the DevOps side, including migrating the application and its services from the client's existing provider to team-managed infrastructure on Hostinger.",
 			],
 		},
 		{
@@ -130,7 +130,7 @@ export const experience = {
 				"Created and maintained the project, leading a small team and producing technical specifications and code documentation for onboarding developers.",
 				"Built the React front end with TanStack Query and Tailwind, and an Express API with OpenAPI specifications, modelling the database with Sequelize.",
 				"Implemented reporting on users and project budgets, including integrating Azure tasks into the reports.",
-				"Created MCP servers that let AI summarise users’ daily and weekly reports and help the team generate weekly reports.",
+				"Created MCP servers that let AI summarise users' daily and weekly reports and help the team generate weekly reports.",
 				"Built the release pipelines and took product updates from ticket to production.",
 			],
 		},
@@ -138,7 +138,7 @@ export const experience = {
 	internship: {
 		company: "Accordia Group LLC",
 		role: "Software Engineering Intern",
-		dates: "05.2022 – 07.2022",
+		dates: "05.2022 - 07.2022",
 		summary:
 			"Built “Mini Security Master”, a web application for stock securities and options: designed the database, built the .NET (C#) back end and the Angular front end.",
 	},
@@ -147,19 +147,33 @@ export const experience = {
 // Newest first.
 export const projects: Project[] = [
 	{
+		title: "Interoperable Mobile GIS for Butterfly monitoring",
+		repo: "https://github.com/AleksaMilojkovic17252/butterfly-monitoring",
+		dates: "09.2026 - 12.2026",
+		description:
+			"An offline-first Flutter Android app with a Django/PostGIS backend that biologists use for standardised butterfly transect surveys. It records GPS tracks in the background, takes photos, and syncs to the server with conflict detection. Survey data is published through OGC API - Features (pygeoapi), and microclimate and weather data through SensorThings API (FROST-Server, live over MQTT) and OGC API - EDR. System is interoperable with OGC complient clients.",
+		stack: ["Flutter/Dart", "Riverpod", "Drift", "flutter_map", "MQTT", "Django", "PostGIS", "MinIO", "pygeoapi", "FROST-server"]},
+	{
+		title: "Modern OGC API Standards for Moving Objects and Sensor Data",
+		repo: "https://github.com/AleksaMilojkovic17252/gis-standards-project",
+		dates: "10.2026 - 11.2026",
+		description:
+			"Research project that implements three OGC standards (SensorThings API, EDR, Moving Features), using simulated train trajectories across Austria and real weather data (from GeoSphare Austria), with a React + Leaflet web client. Users can get weather data from rail lines and trains by comparing them to the nearest weather station.",
+		stack: ["PostGIS", "MobilityDB", "FROST-server", "pygeoapi", "FastAPI", "MQTT", "React", "Leaflet", "QGIS", "lua"]},
+	{
 		title: "Multimodal media player",
 		repo: "https://github.com/AleksaMilojkovic17252/multimodal-media-controller",
-		dates: "07.2026 – 08.2026",
+		dates: "07.2026 - 08.2026",
 		description:
 			"Built a fully offline Linux media controller in Python and PyQt, driven by hand gestures and voice. A custom 1D-CNN gesture model reached macro-F1 0.930 under leave-one-group-out validation, a grammar-constrained Vosk recogniser raised voice recognition from 78.6% to 100%, and the pipeline is covered by 197 tests.",
 		stack: ["Python", "PyQt", "Vosk"],
 	},
 	{
-		title: "Mapping Austria’s public transportation system",
+		title: "Mapping Austria's public transportation system",
 		repo: "https://github.com/AleksaMilojkovic17252/gis-project-part-3",
-		dates: "03.2026 – 05.2026",
+		dates: "03.2026 - 05.2026",
 		description:
-			"End-to-end geospatial pipeline over Austrian OpenStreetMap data: PostGIS spatial analysis, OGC API–Features endpoints behind a React/Leaflet client, and SUMO traffic simulation analysed with GeoPandas and MovingPandas to surface congestion and emission hot spots.",
+			"End-to-end geospatial pipeline over Austrian OpenStreetMap data: PostGIS spatial analysis, OGC API-Features endpoints behind a React/Leaflet client, and SUMO traffic simulation analysed with GeoPandas and MovingPandas to surface congestion and emission hot spots.",
 		stack: [
 			"PostGIS",
 			"React",
@@ -173,16 +187,16 @@ export const projects: Project[] = [
 	{
 		title: "Android camping application",
 		repo: "https://github.com/AleksaMilojkovic17252/MOSISProjAleMat",
-		dates: "06.2022 – 09.2022",
+		dates: "06.2022 - 09.2022",
 		description:
 			"Camping trip planner with live user locations and activities on OSM maps (“Android Development” course).",
 		stack: ["Android", "OpenStreetMap"],
 	},
 	{
 		title: "ELK Stack with Packetbeat for network traffic analysis",
-		dates: "11.2021 – 12.2021",
+		dates: "11.2021 - 12.2021",
 		description:
-			"Set up the ELK stack (Elasticsearch, Logstash, Kibana) with Packetbeat to monitor the university’s network traffic, with dashboards for HTTP and TLS traffic. Course project for “Computer Network Design”.",
+			"Set up the ELK stack (Elasticsearch, Logstash, Kibana) with Packetbeat to monitor the university's network traffic, with dashboards for HTTP and TLS traffic. Course project for “Computer Network Design”.",
 		stack: ["Elasticsearch", "Logstash", "Kibana", "Packetbeat"],
 	},
 ];
@@ -232,7 +246,7 @@ export const skills = [
 export const education = [
 	{
 		school: "Faculty of Electronic Engineering, Niš",
-		dates: "10.2025 – present",
+		dates: "10.2025 - present",
 		degree: "Master of Computer Science and Informatics",
 		gpa: "GPA 10 / 10",
 		description:
@@ -240,7 +254,7 @@ export const education = [
 	},
 	{
 		school: "Faculty of Electronic Engineering, Niš",
-		dates: "10.2018 – 12.2023",
+		dates: "10.2018 - 12.2023",
 		degree: "Bachelor of Computer Science and Informatics",
 		gpa: "GPA 9.3 / 10",
 		description:
@@ -251,9 +265,9 @@ export const education = [
 export const certifications = [
 	{
 		title: "CCNA: Computer Networking, Cisco Academy, Niš",
-		dates: "12.2022 – 05.2024",
+		dates: "12.2022 - 05.2024",
 	},
-	{ title: "NDG Linux Essentials, Niš", dates: "12.2022 – 05.2023" },
+	{ title: "NDG Linux Essentials, Niš", dates: "12.2022 - 05.2023" },
 ];
 
 export const languages = [
